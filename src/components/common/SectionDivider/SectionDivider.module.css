@@ -1,0 +1,33 @@
+.divider {
+  --divider-h: clamp(78px, 9vw, 128px);
+  --overhang: 60px;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: var(--divider-h);
+  overflow: hidden;
+  /* o fundo é a cor da seção de baixo: aparece entre/abaixo dos dentes */
+}
+
+.teeth {
+  position: absolute;
+  top: calc(-1 * var(--overhang));
+  left: 0;
+  right: 0;
+  height: calc(var(--divider-h) + var(--overhang));
+  display: flex;
+  align-items: flex-start;
+}
+
+/* cada "dente" é um bloco da cor da seção de cima, ancorado no topo */
+.tooth {
+  flex: 1 1 0%;
+  align-self: flex-start;
+  /* sobreposição (mesma cor → invisível) elimina a fresta sub-pixel entre os
+     blocos no mobile, onde o arredondamento das larguras flex cria a "linha" */
+  margin-right: -1.5px;
+  will-change: transform;
+}
+.tooth:last-child {
+  margin-right: 0;
+}

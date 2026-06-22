@@ -1,0 +1,100 @@
+.head {
+  margin-bottom: var(--space-2xl);
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+/* trilho base + progresso */
+.track {
+  position: absolute;
+  background: var(--color-line);
+  z-index: 0;
+}
+.progress {
+  position: absolute;
+  background: var(--gradient-gold);
+  transform-origin: top center;
+  z-index: 1;
+}
+
+/* mobile: linha vertical à esquerda */
+.track,
+.progress {
+  left: 27px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+}
+.progress {
+  transform: scaleY(0);
+}
+
+.step {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+.marker {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-gold-soft);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-gold-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.stepBody {
+  padding-top: 0.5rem;
+}
+.stepTitle {
+  margin-bottom: 0.4rem;
+}
+.stepText {
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+  max-width: 46ch;
+}
+
+@media (min-width: 920px) {
+  .timeline {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+  }
+  .track,
+  .progress {
+    left: 0;
+    right: 0;
+    top: 27px;
+    bottom: auto;
+    width: auto;
+    height: 2px;
+  }
+  .progress {
+    transform-origin: left center;
+    transform: scaleX(0);
+  }
+  .step {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    text-align: left;
+  }
+  .stepBody {
+    padding-top: 0;
+  }
+}

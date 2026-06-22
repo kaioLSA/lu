@@ -1,0 +1,13 @@
+.text {
+  display: inline;
+}
+
+.word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* espaço entre palavras preservado pelo whitespace natural */
+.word::after {
+  content: '\00a0';
+}

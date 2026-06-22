@@ -1,0 +1,89 @@
+/**
+ * Design tokens — Luciana Reis Organizer
+ * Paleta extraída da identidade oficial da marca (dourado champagne + grafite).
+ */
+:root {
+  /* ---------- Cores da marca ---------- */
+  --color-gold: #b2a282; /* dourado champagne — cor primária da marca */
+  --color-gold-light: #c9b68f;
+  --color-gold-soft: #d8cdb6;
+  --color-gold-dark: #9c8a66;
+
+  --color-charcoal: #2d2f32; /* títulos / seções escuras */
+  --color-charcoal-soft: #3b3e43;
+  --color-charcoal-deep: #26282b; /* base escura do hero (radial gradient) */
+
+  /* ---------- Neutros ---------- */
+  --color-bg: #faf8f4; /* marfim quente */
+  --color-bg-alt: #f1ece3; /* areia suave */
+  --color-surface: #ffffff;
+  --color-text: #333333;
+  --color-text-muted: #6f6a62;
+  --color-text-onDark: #f3efe8;
+  --color-text-onDark-muted: #b9b4ab;
+
+  --color-line: rgba(45, 47, 50, 0.12);
+  --color-line-onDark: rgba(243, 239, 232, 0.16);
+
+  /* ---------- Gradientes ---------- */
+  --gradient-gold: linear-gradient(135deg, #c9b68f 0%, #b2a282 55%, #9c8a66 100%);
+  --gradient-dark: linear-gradient(160deg, #3b3e43 0%, #2d2f32 100%);
+  --gradient-veil: linear-gradient(180deg, rgba(45, 47, 50, 0) 0%, rgba(45, 47, 50, 0.72) 100%);
+
+  /* ---------- Tipografia ----------
+     Sistema inspirado no Claude/Anthropic: serifada editorial (Tiempos-like)
+     para títulos + grotesca limpa (Styrene-like) para texto e interface. */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-eyebrow: 'Hanken Grotesk', var(--font-body);
+
+  /* Escala tipográfica fluida (clamp: mobile-first) */
+  --fs-eyebrow: 0.78rem;
+  --fs-body: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --fs-lead: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
+  --fs-h4: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
+  --fs-h3: clamp(1.5rem, 1.3rem + 1vw, 2.1rem);
+  --fs-h2: clamp(2rem, 1.6rem + 2vw, 3.4rem);
+  --fs-h1: clamp(2.6rem, 1.9rem + 3.4vw, 5.2rem);
+
+  --lh-tight: 1.05;
+  --lh-snug: 1.18;
+  --lh-body: 1.7;
+
+  /* ---------- Espaçamento ---------- */
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: clamp(4.5rem, 3rem + 6vw, 8rem); /* padding vertical de seção */
+
+  /* ---------- Layout ---------- */
+  --container-max: 1200px;
+  --container-wide: 1360px;
+  --container-pad: clamp(1.25rem, 0.5rem + 3vw, 3rem);
+
+  /* ---------- Raio / Sombra ---------- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 4px 16px rgba(45, 47, 50, 0.06);
+  --shadow-md: 0 16px 40px rgba(45, 47, 50, 0.1);
+  --shadow-lg: 0 30px 70px rgba(45, 47, 50, 0.16);
+  --shadow-gold: 0 18px 40px rgba(156, 138, 102, 0.28);
+
+  /* ---------- Movimento ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --transition-fast: 0.2s var(--ease-out);
+  --transition-base: 0.35s var(--ease-out);
+  --transition-slow: 0.6s var(--ease-out);
+
+  /* ---------- Camadas ---------- */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-float: 150;
+}

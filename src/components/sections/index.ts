@@ -1,0 +1,10 @@
+export { Hero } from './Hero/Hero';
+export { About } from './About/About';
+export { Services } from './Services/Services';
+export { Benefits } from './Benefits/Benefits';
+export { Process } from './Process/Process';
+export { Gallery } from './Gallery/Gallery';
+export { Testimonials } from './Testimonials/Testimonials';
+export { Faq } from './Faq/Faq';
+export { Cta } from './Cta/Cta';
+export { Contact } from './Contact/Contact';

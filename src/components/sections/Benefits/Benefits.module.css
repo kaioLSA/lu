@@ -1,0 +1,74 @@
+.head {
+  margin-bottom: var(--space-xl);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+  background: var(--color-line-onDark);
+  border: 1px solid var(--color-line-onDark);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.card {
+  position: relative;
+  padding: var(--space-lg);
+  background: var(--color-charcoal);
+  transition: background-color var(--transition-base);
+}
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-gold);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  pointer-events: none;
+}
+.card:hover {
+  background: #34373c;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: rgba(201, 182, 143, 0.12);
+  color: var(--color-gold-light);
+  margin-bottom: var(--space-md);
+  transition:
+    transform var(--transition-base),
+    background-color var(--transition-base);
+}
+.card:hover .icon {
+  transform: translateY(-4px) rotate(-4deg);
+  background: var(--gradient-gold);
+  color: #fff;
+}
+
+.title {
+  color: var(--color-text-onDark);
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  color: var(--color-text-onDark-muted);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 980px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

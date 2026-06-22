@@ -1,0 +1,107 @@
+.footer {
+  background: var(--gradient-dark);
+  color: var(--color-text-onDark-muted);
+  padding-top: var(--space-2xl);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-xl);
+  grid-template-columns: 1fr;
+  padding-bottom: var(--space-xl);
+}
+
+.brand {
+  max-width: 360px;
+}
+
+.logo {
+  height: 42px;
+  width: auto;
+  margin-bottom: var(--space-md);
+}
+
+.tagline {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--color-text-onDark);
+  margin-bottom: var(--space-md);
+}
+
+.social {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  color: var(--color-text-onDark);
+  border: 1px solid var(--color-line-onDark);
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base),
+    transform var(--transition-base);
+}
+.socialLink:hover {
+  background: var(--gradient-gold);
+  color: var(--color-charcoal);
+  border-color: transparent;
+  transform: translateY(-3px);
+}
+
+.colTitle {
+  font-family: var(--font-eyebrow);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+  margin-bottom: var(--space-md);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.list a {
+  color: var(--color-text-onDark-muted);
+  transition: color var(--transition-fast);
+}
+.list a:hover {
+  color: var(--color-text-onDark);
+}
+
+.contactItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: space-between;
+  align-items: center;
+  padding-block: var(--space-md);
+  border-top: 1px solid var(--color-line-onDark);
+  font-size: 0.82rem;
+}
+
+.bottom a {
+  color: var(--color-gold-light);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1.6fr 1fr 1.2fr;
+  }
+}

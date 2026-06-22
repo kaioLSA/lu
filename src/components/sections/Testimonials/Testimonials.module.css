@@ -1,0 +1,127 @@
+.head {
+  margin-bottom: var(--space-xl);
+}
+
+.slider {
+  position: relative;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.card {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 5vw, 3.5rem);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.quoteMark {
+  display: inline-flex;
+  color: var(--color-gold);
+  margin-bottom: var(--space-sm);
+}
+
+.stars {
+  display: inline-flex;
+  gap: 0.2rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-md);
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 2rem);
+  line-height: 1.45;
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-lg);
+}
+
+/* animação de troca (somente transform/opacity) */
+.fade {
+  animation: fadeSlide 0.6s var(--ease-out);
+}
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.person {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  border: 2px solid var(--color-gold-soft);
+}
+.personMeta {
+  text-align: left;
+}
+.name {
+  font-weight: 600;
+  color: var(--color-charcoal);
+}
+.role {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.arrow {
+  display: inline-grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-line);
+  color: var(--color-charcoal);
+  background: var(--color-surface);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+.arrow:hover {
+  background: var(--gradient-gold);
+  color: #fff;
+  border-color: transparent;
+  transform: scale(1.05);
+}
+
+.dots {
+  display: inline-flex;
+  gap: 0.5rem;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-line);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+.dotActive {
+  background: var(--color-gold);
+  transform: scale(1.3);
+}

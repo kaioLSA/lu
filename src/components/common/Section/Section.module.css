@@ -1,0 +1,27 @@
+.section {
+  position: relative;
+  padding-block: var(--space-2xl);
+  scroll-margin-top: 90px;
+}
+
+.light {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.alt {
+  background-color: var(--color-bg-alt);
+  color: var(--color-text);
+}
+
+.dark {
+  background: var(--gradient-dark);
+  color: var(--color-text-onDark);
+}
+
+.dark :global(h1),
+.dark :global(h2),
+.dark :global(h3),
+.dark :global(h4) {
+  color: var(--color-text-onDark);
+}

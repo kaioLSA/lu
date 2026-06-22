@@ -1,0 +1,112 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.figure {
+  position: relative;
+  order: -1;
+}
+
+.imageFrame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.accent {
+  position: absolute;
+  inset: auto auto -20px -20px;
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-gold);
+  opacity: 0.18;
+  z-index: -1;
+}
+
+.experience {
+  position: absolute;
+  top: 24px;
+  right: -16px;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.2rem;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+.experienceValue {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-gold-dark);
+  line-height: 1;
+}
+.experienceLabel {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.content {
+  max-width: 560px;
+}
+
+.lead {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  line-height: 1.35;
+  color: var(--color-charcoal);
+  margin: var(--space-md) 0;
+}
+
+.text {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.credentials {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: var(--space-lg) 0;
+}
+.credential {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 500;
+  color: var(--color-charcoal);
+}
+.credentialIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-alt);
+  color: var(--color-gold-dark);
+  flex-shrink: 0;
+}
+
+.signature {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.6rem;
+  color: var(--color-charcoal);
+  margin-top: var(--space-md);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: var(--space-2xl);
+  }
+  .figure {
+    order: 0;
+  }
+}

@@ -1,0 +1,113 @@
+.button {
+  --btn-bg: var(--color-charcoal);
+  --btn-fg: var(--color-text-onDark);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem 2rem;
+  font-family: var(--font-eyebrow);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--btn-fg);
+  background: var(--btn-bg);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    color var(--transition-base);
+  will-change: transform;
+}
+
+/* preenchimento animado com transform (sem custo de layout) */
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--gradient-gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--transition-base);
+}
+
+.button:hover {
+  color: var(--color-charcoal);
+  box-shadow: var(--shadow-gold);
+  transform: translateY(-2px);
+}
+
+.button:hover::before {
+  transform: scaleX(1);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.label {
+  position: relative;
+  z-index: 1;
+}
+
+.icon {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  transition: transform var(--transition-base);
+}
+
+.button:hover .icon {
+  transform: translateX(4px);
+}
+
+/* ---------- Variantes ---------- */
+.gold {
+  --btn-bg: var(--gradient-gold);
+  --btn-fg: var(--color-charcoal);
+}
+.gold::before {
+  background: var(--color-charcoal);
+}
+.gold:hover {
+  color: var(--color-text-onDark);
+}
+
+.outline {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-charcoal);
+  box-shadow: inset 0 0 0 1.5px var(--color-charcoal);
+}
+.outline:hover {
+  color: var(--color-charcoal);
+  box-shadow:
+    inset 0 0 0 1.5px var(--color-gold),
+    var(--shadow-gold);
+}
+
+.onDark.outline {
+  --btn-fg: var(--color-text-onDark);
+  box-shadow: inset 0 0 0 1.5px var(--color-line-onDark);
+}
+.onDark.outline:hover {
+  color: var(--color-charcoal);
+}
+
+/* ---------- Tamanhos ---------- */
+.lg {
+  padding: 1.15rem 2.4rem;
+  font-size: 0.86rem;
+}
+.sm {
+  padding: 0.75rem 1.4rem;
+  font-size: 0.75rem;
+}
+
+.full {
+  width: 100%;
+}
